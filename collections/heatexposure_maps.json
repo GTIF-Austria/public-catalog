@@ -108,7 +108,7 @@
   "Citation": {},
   "CollectionGroup": "Sustainable Cities",
   "Colorlegend": {
-    "title": "Heat Exposure (example: ambulance services)",
+    "title": "Heat Exposure (example: health services)",
     "markType": "rect",
     "scaleType": "categorical",
     "range": [
