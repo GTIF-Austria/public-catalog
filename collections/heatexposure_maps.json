@@ -118,10 +118,10 @@
       "#933CDC"
     ],
     "domain": [
-      "Low \\n Early signs of cardioraspiratory strain during heatwaves",
-      "medium",
-      "high",
-      "very high"
+      "Low (Early signs of cardioraspiratory strain during heatwaves)",
+      "Medium (Cardioraspiratory strain clearly evident)",
+      "High (Increased cardioraspiratoy strain)",
+      "Very high (Chronic cardioraspiratoy strain)"
     ]
   },
   "OverlayLayers": []
