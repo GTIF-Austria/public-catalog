@@ -1,7 +1,7 @@
 {
   "Name": "heatrisk_vienna",
-  "Title": "Hitzeriskobewertung nach IPCC",
-  "Description": "Hitzerisikobewertung nach Risikokonzept des IPCC für das Beispiel Wien. Die Klimagefahr wird abgebildet durch eine Kombination von Klimadaten und Stadtklimaanalysen und mit Expositionsdaten der Bevölkerung nach Altersgruppen zu hochaufgelösten Hitzeexpostionskarten verschnitten. Die Risikobewertung wird durch Vulnerabilität in Form einen Overlaylayers besonders vulnerabler Einrichtungen und relevanter Infrastruktur vervollständigt.\n",
+  "Title": "Heat Risk according to IPCC",
+  "Description": "Heat risk assessment according to the IPCC risk framework using Vienna as an example. Climate hazard is represented through a combination of climate data and urban climate analyses, which are intersected with population exposure data by age group to create high-resolution heat exposure maps. The risk assessment is further complemented by a vulnerability component in the form of an overlay layer showing particularly vulnerable facilities and relevant infrastructure.\n",
   "CollectionGroup": "Sustainable Cities",
   "Collections": [
     "heatexposure_maps",
@@ -18,7 +18,7 @@
     }
   ],
   "Image": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png",
-  "ShortDescription": "Hitzerisikobewertung nach Risikokonzept des IPCC für das Beispiel Wien. Die Klimagefahr wird abgebildet durch eine Kombination von Klimadaten und Stadtklimaanalysen und mit Expostionsdaten der Bevölkerung nach Altersgruppen zu hochaufgelösten Hitzeexpostionskarten verschnitten. Die Risikobewertung wird durch Vulnerabilität in Form einen Overlaylayers besonders vulnerabler Einrichtungen und relevanter Infrastruktur vervollständigt.",
+  "ShortDescription": "Heat risk assessment based on the IPCC risk framework, using Vienna as a case study. Climate hazard is characterized through a combination of climate data and urban climate analyses. These are overlaid with population exposure data differentiated by age group to generate high-resolution heat exposure maps. The assessment is completed by integrating vulnerability information in the form of an overlay layer identifying particularly vulnerable facilities and relevant infrastructure.",
   "Stories": [
     {
       "Url": "https://github.com/GTIF-Austria/public-narratives/blob/main/heat_risk_maps.md",
