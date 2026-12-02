@@ -1,7 +1,7 @@
 {
   "Name": "heatrisk_watermark",
-  "Title": "Höhere Auflösung verfügbar - Wassermarke",
-  "Description": "waatermark\n",
+  "Title": "Higher Resolution Available (Watermark)",
+  "Description": "Watermark\n",
   "CollectionGroup": "Sustainable Cities",
   "Themes": [
     "Sustainable Cities"
@@ -12,8 +12,8 @@
       "Url": "https://www.ait.ac.at/en/about-the-ait/center/center-for-energy"
     }
   ],
-  "Image": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png",
-  "ShortDescription": "Hitzerisikobewertung nach Risikokonzept des IPCC für das Beispiel Wien. Die Klimagefahr wird abgebildet durch eine Kombination von Klimadaten und Stadtklimaanalysen und mit Expostionsdaten der Bevölkerung nach Altersgruppen zu hochaufgelösten Hitzeexpostionskarten verschnitten. Die Risikobewertung wird durch Vulnerabilität in Form einen Overlaylayers besonders vulnerabler Einrichtungen und relevanter Infrastruktur vervollständigt.",
+  "Image": "https://obs.eu-nl.otc.t-systems.com/gtif-austria/public/heatrisk/HeatRiskScreenshot.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ZF4DNQKHYPLZN95ABGS6%2F20261202%2Feu-nl%2Fs3%2Faws4_request&X-Amz-Date=20261202T144631Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=8635c33c20e5e754fd7da6e59bc5379ae29f599dc39c69d07d6ca6159153d467",
+  "ShortDescription": "Heat risk assessment based on the IPCC risk framework, using Vienna as a case study. Climate hazard is characterized through a combination of climate data and urban climate analyses. These are integrated with age-specific population exposure data to produce high-resolution heat exposure maps. The assessment is completed by incorporating vulnerability through an overlay layer identifying particularly vulnerable facilities and critical infrastructure.",
   "Stories": [
     {
       "Url": "https://github.com/GTIF-Austria/public-narratives/blob/main/heat_risk_maps.md",
@@ -23,7 +23,7 @@
   ],
   "Resources": [
     {
-      "Style": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/styles/watermark_style.json",
+      "Style": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/styles/style_watermark.json",
       "TimeEntries": [
         {
           "Time": "2020",
