@@ -118,12 +118,11 @@
       "#933CDC"
     ],
     "domain": [
-      "gering",
-      "mittel",
-      "stark",
-      "sehr stark"
-    ],
-  "labelExpr": "datum.label == 'mittel' ? ['mittel', 'Herzprobleme'] : datum.label"
+      "low",
+      "medium",
+      "high",
+      "very high"
+    ]
   },
   "OverlayLayers": []
 }
