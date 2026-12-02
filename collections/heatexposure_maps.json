@@ -122,7 +122,8 @@
       "Medium (Cardioraspiratory strain clearly evident)",
       "High (Increased cardioraspiratoy strain)",
       "Very high (Chronic cardioraspiratoy strain)"
-    ]
+    ],
+  "labelExpr": "datum.label == 'mittel' ? ['Medium (Cardioraspiratory strain clearly evident)', 'Herzprobleme'] : datum.label"
   },
   "OverlayLayers": []
 }
