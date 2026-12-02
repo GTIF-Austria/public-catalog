@@ -1,7 +1,7 @@
 {
   "Name": "heatrisk_watermark",
   "Title": "Höhere Auflösung verfügbar - Wassermarke",
-  "Description": "waatermark\n",
+  "Description": "watermark\n",
   "CollectionGroup": "Sustainable Cities",
   "Themes": [
     "Sustainable Cities"
@@ -23,7 +23,7 @@
   ],
   "Resources": [
     {
-      "Style": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/styles/watermark_style.json",
+      "Style": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/styles/style_watermark.json",
       "TimeEntries": [
         {
           "Time": "2020",
