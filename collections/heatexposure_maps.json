@@ -122,7 +122,8 @@
       "mittel",
       "stark",
       "sehr stark"
-    ]
+    ],
+  "labelExpr": "datum.label == 'mittel' ? ['mittel', 'Herzprobleme'] : datum.label"
   },
   "OverlayLayers": []
 }
