@@ -1,7 +1,7 @@
 {
   "Name": "heatexposure_vienna",
-  "Title": "Hitzeexposition nach IPCC",
-  "Description": "Hitzerexposition nach Risikokonzept des IPCC für das Beispiel Wien. Die Klimagefahr wird abgebildet durch eine Kombination von Klimadaten und Stadtklimaanalysen und mit Expostionsdaten der Bevölkerung nach Altersgruppen zu hochaufgelösten Hitzeexpostionskarten verschnitten.  ",
+  "Title": "Heat Exposure according to IPCC",
+  "Description": "Heat exposure assessment according to the IPCC risk framework using Vienna as an example. Climate hazard is represented through a combination of climate data and urban climate analyses and is overlaid with population exposure data by age group to generate high-resolution heat exposure maps.",
   "Resources": [
     {
       "Name": "COG source",
