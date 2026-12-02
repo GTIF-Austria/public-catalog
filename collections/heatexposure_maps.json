@@ -108,7 +108,7 @@
   "Citation": {},
   "CollectionGroup": "Sustainable Cities",
   "Colorlegend": {
-    "title": "Hitzeexposition",
+    "title": "Heat Exposure",
     "markType": "rect",
     "scaleType": "categorical",
     "range": [
