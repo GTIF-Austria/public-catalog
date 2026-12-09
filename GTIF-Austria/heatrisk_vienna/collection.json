@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "heatrisk_vienna",
   "stac_version": "1.1.0",
-  "description": "Hitzerisikobewertung nach Risikokonzept des IPCC für das Beispiel Wien. Die Klimagefahr wird abgebildet durch eine Kombination von Klimadaten und Stadtklimaanalysen und mit Expositionsdaten der Bevölkerung nach Altersgruppen zu hochaufgelösten Hitzeexpostionskarten verschnitten. Die Risikobewertung wird durch Vulnerabilität in Form einen Overlaylayers besonders vulnerabler Einrichtungen und relevanter Infrastruktur vervollständigt.\n",
+  "description": "Heat risk assessment according to the IPCC risk framework using Vienna as an example. Climate hazard is represented through a combination of climate data and urban climate analyses, which are intersected with population exposure data by age group to create high-resolution heat exposure maps. The risk assessment is further complemented by a vulnerability component in the form of an overlay layer showing particularly vulnerable facilities and relevant infrastructure.\n",
   "links": [
     {
       "rel": "root",
@@ -14,7 +14,7 @@
       "rel": "child",
       "href": "./heatexposure_vienna/collection.json",
       "type": "application/json",
-      "title": "Hitzeexposition nach IPCC",
+      "title": "Heat Exposure according to IPCC",
       "endpointtype": "COG source",
       "id": "heatexposure_vienna",
       "themes": [
@@ -24,7 +24,7 @@
         "AIT Center for Energy"
       ],
       "thumbnail": [
-        "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png"
+        "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/HeatRiskScreenshot.png"
       ],
       "collection_group": "Sustainable Cities"
     },
@@ -32,9 +32,9 @@
       "rel": "child",
       "href": "./heatrisk_high_res/collection.json",
       "type": "application/json",
-      "title": "shape",
+      "title": "Area with high-res data",
       "endpointtype": "GeoJSON source",
-      "shortdescription": "Hitzerisikobewertung nach Risikokonzept des IPCC für das Beispiel Wien. Die Klimagefahr wird abgebildet durch eine Kombination von Klimadaten und Stadtklimaanalysen und mit Expostionsdaten der Bevölkerung nach Altersgruppen zu hochaufgelösten Hitzeexpostionskarten verschnitten. Die Risikobewertung wird durch Vulnerabilität in Form einen Overlaylayers besonders vulnerabler Einrichtungen und relevanter Infrastruktur vervollständigt.",
+      "shortdescription": "Heat risk assessment based on the IPCC risk framework, using Vienna as a case study. Climate hazard is characterized through a combination of climate data and urban climate analyses. These are integrated with age-specific population exposure data to produce high-resolution heat exposure maps. The assessment is completed by incorporating vulnerability through an overlay layer identifying particularly vulnerable facilities and critical infrastructure.",
       "id": "heatrisk_high_res",
       "themes": [
         "Sustainable Cities"
@@ -43,7 +43,7 @@
         "AIT Center for Energy"
       ],
       "thumbnail": [
-        "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png"
+        "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/HeatRiskScreenshot.png"
       ],
       "collection_group": "Sustainable Cities"
     },
@@ -51,9 +51,9 @@
       "rel": "child",
       "href": "./heatrisk_watermark/collection.json",
       "type": "application/json",
-      "title": "Höhere Auflösung verfügbar - Wassermarke",
+      "title": "Higher Resolution Available (Watermark)",
       "endpointtype": "COG source",
-      "shortdescription": "Hitzerisikobewertung nach Risikokonzept des IPCC für das Beispiel Wien. Die Klimagefahr wird abgebildet durch eine Kombination von Klimadaten und Stadtklimaanalysen und mit Expostionsdaten der Bevölkerung nach Altersgruppen zu hochaufgelösten Hitzeexpostionskarten verschnitten. Die Risikobewertung wird durch Vulnerabilität in Form einen Overlaylayers besonders vulnerabler Einrichtungen und relevanter Infrastruktur vervollständigt.",
+      "shortdescription": "Heat risk assessment based on the IPCC risk framework, using Vienna as a case study. Climate hazard is characterized through a combination of climate data and urban climate analyses. These are integrated with age-specific population exposure data to produce high-resolution heat exposure maps. The assessment is completed by incorporating vulnerability through an overlay layer identifying particularly vulnerable facilities and critical infrastructure.",
       "id": "heatrisk_watermark",
       "themes": [
         "Sustainable Cities"
@@ -62,7 +62,7 @@
         "AIT Center for Energy"
       ],
       "thumbnail": [
-        "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png"
+        "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/HeatRiskScreenshot.png"
       ],
       "collection_group": "Sustainable Cities"
     },
@@ -124,7 +124,7 @@
   "stac_extensions": [
     "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
   ],
-  "shortdescription": "Hitzerisikobewertung nach Risikokonzept des IPCC für das Beispiel Wien. Die Klimagefahr wird abgebildet durch eine Kombination von Klimadaten und Stadtklimaanalysen und mit Expostionsdaten der Bevölkerung nach Altersgruppen zu hochaufgelösten Hitzeexpostionskarten verschnitten. Die Risikobewertung wird durch Vulnerabilität in Form einen Overlaylayers besonders vulnerabler Einrichtungen und relevanter Infrastruktur vervollständigt.",
+  "shortdescription": "Heat risk assessment based on the IPCC risk framework, using Vienna as a case study. Climate hazard is characterized through a combination of climate data and urban climate analyses. These are overlaid with population exposure data differentiated by age group to generate high-resolution heat exposure maps. The assessment is completed by integrating vulnerability information in the form of an overlay layer identifying particularly vulnerable facilities and relevant infrastructure.",
   "eodash:narratives": {
     "heat_risk_maps": {
       "href": "https://gtif-austria.info/narratives/heat_risk_maps",
@@ -144,12 +144,12 @@
       ]
     }
   },
-  "thumbnail": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png",
+  "thumbnail": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/HeatRiskScreenshot.png",
   "themes": [
     "Sustainable Cities"
   ],
   "collection_group": "Sustainable Cities",
-  "title": "Hitzeriskobewertung nach IPCC",
+  "title": "Heat Risk according to IPCC",
   "extent": {
     "spatial": {
       "bbox": [
@@ -188,7 +188,7 @@
       "Sustainable Cities"
     ],
     "thumbnail": [
-      "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png"
+      "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/HeatRiskScreenshot.png"
     ]
   },
   "assets": {
@@ -211,7 +211,7 @@
       ]
     },
     "thumbnail": {
-      "href": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png",
+      "href": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/HeatRiskScreenshot.png",
       "type": "image/png",
       "roles": [
         "thumbnail"

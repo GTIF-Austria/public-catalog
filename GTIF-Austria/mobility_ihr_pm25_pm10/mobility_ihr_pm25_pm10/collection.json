@@ -62,7 +62,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 70040,
+      "file:size": 69856,
       "roles": [
         "collection-mirror"
       ]

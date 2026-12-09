@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "heatexposure_vienna",
   "stac_version": "1.1.0",
-  "description": "Hitzerexposition nach Risikokonzept des IPCC für das Beispiel Wien. Die Klimagefahr wird abgebildet durch eine Kombination von Klimadaten und Stadtklimaanalysen und mit Expostionsdaten der Bevölkerung nach Altersgruppen zu hochaufgelösten Hitzeexpostionskarten verschnitten.  ",
+  "description": "Heat exposure assessment according to the IPCC risk framework using Vienna as an example. Climate hazard is represented through a combination of climate data and urban climate analyses and is overlaid with population exposure data by age group to generate high-resolution heat exposure maps.",
   "links": [
     {
       "rel": "root",
@@ -15,14 +15,14 @@
       "href": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/styles/heat_risk_multiband_style.json",
       "type": "text/cog-styles",
       "asset:keys": [
-        "Hitzeexposition"
+        "Heat Exposure"
       ]
     },
     {
       "rel": "parent",
       "href": "../collection.json",
       "type": "application/json",
-      "title": "Hitzeriskobewertung nach IPCC"
+      "title": "Heat Risk according to IPCC"
     }
   ],
   "stac_extensions": [
@@ -30,7 +30,7 @@
     "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
   ],
   "eox:colorlegend": {
-    "title": "Hitzeexposition",
+    "title": "Heat Exposure (example: health services)",
     "markType": "rect",
     "scaleType": "categorical",
     "range": [
@@ -40,17 +40,17 @@
       "#933CDC"
     ],
     "domain": [
-      "gering",
-      "mittel",
-      "stark",
-      "sehr stark"
+      "Low (Early signs of cardioraspiratory strain during heatwaves)",
+      "Medium (Cardioraspiratory strain clearly evident)",
+      "High (Increased cardioraspiratoy strain)",
+      "Very high (Chronic cardioraspiratoy strain)"
     ]
   },
   "eodash:narratives": {
     "heat_risk_maps": {
       "href": "https://gtif-austria.info/narratives/heat_risk_maps",
       "type": "text/markdown",
-      "title": "Hitzerisikokarten Narrativ",
+      "title": "Heat Risk Narrative",
       "alternate": {
         "raw": {
           "href": "https://raw.githubusercontent.com/GTIF-Austria/public-narratives/main/heat_risk_maps.md",
@@ -65,13 +65,13 @@
       ]
     }
   },
-  "thumbnail": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png",
+  "thumbnail": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/HeatRiskScreenshot.png",
   "themes": [
     "Sustainable Cities"
   ],
   "collection_group": "Sustainable Cities",
   "endpointtype": "COG source",
-  "title": "Hitzeexposition nach IPCC",
+  "title": "Heat Exposure according to IPCC",
   "extent": {
     "spatial": {
       "bbox": [
@@ -104,7 +104,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 15003,
+      "file:size": 14972,
       "roles": [
         "collection-mirror"
       ]
@@ -112,7 +112,7 @@
     "heat_risk_maps": {
       "href": "https://gtif-austria.info/narratives/heat_risk_maps",
       "type": "text/markdown",
-      "title": "Hitzerisikokarten Narrativ",
+      "title": "Heat Risk Narrative",
       "description": "Rendered page of the story",
       "alternate": {
         "raw": {
@@ -128,7 +128,7 @@
       ]
     },
     "thumbnail": {
-      "href": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png",
+      "href": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/HeatRiskScreenshot.png",
       "type": "image/png",
       "roles": [
         "thumbnail"

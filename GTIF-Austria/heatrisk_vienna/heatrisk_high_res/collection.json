@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "heatrisk_high_res",
   "stac_version": "1.1.0",
-  "description": "sjape\n",
+  "description": "Area\n",
   "links": [
     {
       "rel": "root",
@@ -15,21 +15,21 @@
       "href": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/styles/style_shape.json",
       "type": "text/vector-styles",
       "asset:keys": [
-        "Testgebiet mit hoher Auflösung"
+        "Area with high-res data"
       ]
     },
     {
       "rel": "parent",
       "href": "../collection.json",
       "type": "application/json",
-      "title": "Hitzeriskobewertung nach IPCC"
+      "title": "Heat Risk according to IPCC"
     }
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
   ],
-  "shortdescription": "Hitzerisikobewertung nach Risikokonzept des IPCC für das Beispiel Wien. Die Klimagefahr wird abgebildet durch eine Kombination von Klimadaten und Stadtklimaanalysen und mit Expostionsdaten der Bevölkerung nach Altersgruppen zu hochaufgelösten Hitzeexpostionskarten verschnitten. Die Risikobewertung wird durch Vulnerabilität in Form einen Overlaylayers besonders vulnerabler Einrichtungen und relevanter Infrastruktur vervollständigt.",
+  "shortdescription": "Heat risk assessment based on the IPCC risk framework, using Vienna as a case study. Climate hazard is characterized through a combination of climate data and urban climate analyses. These are integrated with age-specific population exposure data to produce high-resolution heat exposure maps. The assessment is completed by incorporating vulnerability through an overlay layer identifying particularly vulnerable facilities and critical infrastructure.",
   "eodash:narratives": {
     "heat_risk_maps": {
       "href": "https://gtif-austria.info/narratives/heat_risk_maps",
@@ -49,13 +49,13 @@
       ]
     }
   },
-  "thumbnail": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png",
+  "thumbnail": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/HeatRiskScreenshot.png",
   "themes": [
     "Sustainable Cities"
   ],
   "collection_group": "Sustainable Cities",
   "endpointtype": "GeoJSON source",
-  "title": "shape",
+  "title": "Area with high-res data",
   "extent": {
     "spatial": {
       "bbox": [
@@ -88,7 +88,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 14870,
+      "file:size": 14742,
       "roles": [
         "collection-mirror"
       ]
@@ -112,7 +112,7 @@
       ]
     },
     "thumbnail": {
-      "href": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/Mockup_heatrisk.png",
+      "href": "https://workspace-ui-public.gtif-austria.hub-otc.eox.at/api/public/share/public-4wazei3y-02/heatrisk/HeatRiskScreenshot.png",
       "type": "image/png",
       "roles": [
         "thumbnail"
